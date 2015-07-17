@@ -1,5 +1,3 @@
-# DZLZH.Wiki
-
 ##Programming
 
 - [PHP]()
